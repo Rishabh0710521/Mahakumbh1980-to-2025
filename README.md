@@ -16,5 +16,6 @@ Mahakumbh 2025 Impact Dashboard
 5.Sentiment and safety: Despite high crowd density, positive sentiment percentages remain high in recent years, while crime incidents and public transport availability metrics help compare how safe and accessible each city is during the festival​
 
 # Here is Dsahboard
-<img width="1505" height="847" alt="Screenshot 2025-11-28 130833" src="https://github.com/user-attachments/assets/3a227487-60b3-487b-8630-61c52a925d64" />
+<img width="1166" height="653" alt="Screenshot 2025-11-28 131108" src="https://github.com/user-attachments/assets/d4f5d85b-6a94-40df-9313-770a508d59b7" />
+
 
